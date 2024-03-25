@@ -21,6 +21,6 @@
 
 Clever toolchain to sync, and coordinate, the various models involved
 
-*Do we consider all the literature on SPLs/SysPLs as part of MoM?*
+_Do we consider all the literature on SPLs/SysPLs as part of MoM?_
 
 ## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)

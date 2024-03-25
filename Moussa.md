@@ -1,0 +1,26 @@
+# GENERAL CONSIDERATIONS
+
+- What kind of models are managed?
+- What kind of application domain?
+
+
+
+# READINGS
+
+
+## Bilic, D. and Brosse, E. and Sadovykh, A. and Truscan, D. et al. An Integrated Model-based Tool Chain for Managing Variability in Complex System Design (ME 2019)
+
+3-phase approach: 
+1. Problem Domain, which includes the variability model based on FMs;
+2. 150% Solution Domain, which describes all possibles products at the level of SYS
+3. Derived variant (100% Model) 
+
+- Context: Automotive construction (Volvo CE, with various models of machinery vehicles based on SYS specifications that include variability)
+- Multiple sources of MoM: variability; SWLC models (requirements, SYS architecture, V&V); SW vs HW
+- Tools: Pure::Variants for FM, Modelio for SysML, based on Variability Exchange Language (VEL) (which requires an extension for Modelio)
+
+Clever toolchain to sync, and coordinate, the various models involved
+
+*Do we consider all the literature on SPLs/SysPLs as part of MoM?*
+
+## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)

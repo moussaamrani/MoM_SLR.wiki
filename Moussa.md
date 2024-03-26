@@ -48,6 +48,11 @@ Very similar to FTG+PM, with three additional features:
 
 This is Workshop paper, maybe a more elaborated description in another paper would provide more details on the kind of relations that may be useful, how it is interesting in practice and which actual work relies on language designers and meta-/modellers. Also a more elaborated description of the example could help better grasp the added value (specifically, the "sync" part is difficult to assess on this example alone).
 
+## Hebig, Regina and Seibel, Andreas and Giese, Holger. On The Unification of Megamodels (MPM 2010) **[!MUST READ!]**
+
+
+
+
 
 
 
@@ -62,8 +67,18 @@ This is Workshop paper, maybe a more elaborated description in another paper wou
 - The usual reference citation is the following: Hebig, Regina and Seibel, Andreas and Giese, Holger. On the Unification of Megamodels. MPM 2011. [Link](https://journal.ub.tu-berlin.de/eceasst/article/view/704)
 A previous attempt at traceability for megamodels seems to be available as an earlier Journal paper: Seibel, Andreas and Neumann, Stefan and Giese, Holger. Dynamic hierarchical mega models: comprehensive traceability and its efficient maintenance. SoSyM 9:49+3--528, 2010. [Link](https://link.springer.com/article/10.1007/s10270-009-0146-z)
 
+- Another historical source is found in the two following sources from [Bezivin, Gerard et al, 2003] [Link]() and [Favre 2004] and [Salay 2004] (which ultimately turned into the concept of ***Macro-Model***
+
+Jean Bézivin, Sébastien Gérard, Pierre-Alain Muller, Laurent Rioux. MDA components: Challenges and Opportunities. Workshop on Metamodelling for MDA, 2003.
+J.-M. Favre. Foundations of Model (Driven) (Reverse) Engineering – Episode I: Story of The Fidus Papyrus and the Solarus. In Proc. of Dagstuhl Seminar on Model Driven Reverse Engineering. 2004.
+R. Salay. Towards a Formal Framework for Multimodeling in Software Engineering. 
+
+## Macromodel
+
+R. Salay, J. Mylopoulos, S. Easterbrook. Using Macromodels to Manage Collections of Related Models. In Proc. of 21st International Conference on Advanced Information Systems Engineering (CAiSE’09). LNCS 5565/2009, pp. 141–155. Springer, Amsterdam, The Netherlands, 8-12 June 2009.
 
 
+ 
 # Snowballing
 
 [] Jouault, Frédéric and Vanhooff, Bert and Bruneliere, Hugo et al. Inter-DSL coordination support by combining megamodeling and model weaving. pp. 2011–2018, SAC 2010

@@ -46,7 +46,7 @@ Very similar to FTG+PM, with three additional features:
 
 3. The activities (aka. Transformations in FTG) are explicitly represented as relations between (meta-?)models, but in a very specific way: it only _creates_ models (instead of being able to be in-place, or update existing models), which ultimately requires _model synchronisation_ to keep track of changes
 
-
+This is Workshop paper, maybe a more elaborated description in another paper would provide more details on the kind of relations that may be useful, how it is interesting in practice and which actual work relies on language designers and meta-/modellers. Also a more elaborated description of the example could help better grasp the added value (specifically, the "sync" part is difficult to assess on this example alone).
 
 
 
@@ -60,3 +60,11 @@ Very similar to FTG+PM, with three additional features:
 ## Megamodel
 
 - The usual reference citation is the following: Hebig, Regina and Seibel, Andreas and Giese, Holger. On the Unification of Megamodels. MPM 2011. [Link](https://journal.ub.tu-berlin.de/eceasst/article/view/704)
+A previous attempt at traceability for megamodels seems to be available as an earlier Journal paper: Seibel, Andreas and Neumann, Stefan and Giese, Holger. Dynamic hierarchical mega models: comprehensive traceability and its efficient maintenance. SoSyM 9:49+3--528, 2010. [Link](https://link.springer.com/article/10.1007/s10270-009-0146-z)
+
+
+
+# Snowballing
+
+[] Jouault, Frédéric and Vanhooff, Bert and Bruneliere, Hugo et al. Inter-DSL coordination support by combining megamodeling and model weaving. pp. 2011–2018, SAC 2010
+[] 

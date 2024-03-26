@@ -1,6 +1,7 @@
 # GENERAL CONSIDERATIONS
 
-- What kind of models are managed?
+- What kind of models/formalisms are managed?
+- What type of models in the OMG pyramid (MMM, MM ou M)
 - What kind of application domain?
 
 

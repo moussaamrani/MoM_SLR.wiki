@@ -1,8 +1,14 @@
 # GENERAL CONSIDERATIONS
 
+**Models**
+
 - What kind of models/formalisms are managed?
 - What type of models in the OMG pyramid (MMM, MM ou M)
 - What kind of application domain?
+
+**Computations**
+
+- What kinds of computations/analysis/processing are possible on the models stored?
 
 
 
@@ -32,7 +38,13 @@ A Global Model Management (GMM) language allows three things:
 
 2. Synchronise automatically (what?)
 
+Very similar to FTG+PM, with three additional features:
 
+1. Metamodels, which play the role of Formalisms in FTG, may be connected to each others through _relations_;
+
+2. It is possible to constrain a metamodel into a _metamodel subset_, and treat models as usual, but against the subset instead of the complete metamodel. 
+
+3. The activities (aka. Transformations in FTG) are explicitly represented as relations between (meta-?)models, but in a very specific way: it only _creates_ models (instead of being able to be in-place, or update existing models), which ultimately requires _model synchronisation_ to keep track of changes
 
 
 
@@ -43,7 +55,7 @@ A Global Model Management (GMM) language allows three things:
 
 ## Metamodel Subset
 
-- [Blouin, Eustage and Diguet, 2014] cite this paper as a reference: V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.](https://ieeexplore.ieee.org/document/6683959)
+- [Blouin, Eustage and Diguet, 2014] cite this paper as a reference: V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.[Link](https://ieeexplore.ieee.org/document/6683959)
 
 ## Megamodel
 

@@ -25,3 +25,11 @@ Clever toolchain to sync, and coordinate, the various models involved
 ***Do we consider all the literature on SPLs/SysPLs as part of MoM?***
 
 ## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
+
+
+
+# CONCEPTS
+
+## Metamodel Subset
+
+[https://ieeexplore.ieee.org/document/6683959](V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.)

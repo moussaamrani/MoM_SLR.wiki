@@ -32,4 +32,4 @@ Clever toolchain to sync, and coordinate, the various models involved
 
 ## Metamodel Subset
 
-[https://ieeexplore.ieee.org/document/6683959](V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.)
+[V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.](https://ieeexplore.ieee.org/document/6683959)

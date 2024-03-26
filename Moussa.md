@@ -26,6 +26,17 @@ Clever toolchain to sync, and coordinate, the various models involved
 
 ## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
 
+A Global Model Management (GMM) language allows three things: 
+
+1. Define _metamodel subsets_, specified as a set of constraints that restricts the use of certain constructions in an original metamodel, thus ensuring that specific activities may be performed by using a predefined subset
+
+2. Synchronise automatically (what?)
+
+
+
+
+
+
 
 
 # CONCEPTS
@@ -33,3 +44,7 @@ Clever toolchain to sync, and coordinate, the various models involved
 ## Metamodel Subset
 
 - [Blouin, Eustage and Diguet, 2014] cite this paper as a reference: V. Gaudel, A. Plantec, F. Singhoff, J. Hugues, P. Dissaux, J. Legrand, Enforcing Software Engineering Tools Interoperability: An Example with AADL Subsets, IEEE International Symposium on Rapid System Prototyping (RSP), pp. 59-65, 2013.](https://ieeexplore.ieee.org/document/6683959)
+
+## Megamodel
+
+- The usual reference citation is the following: Hebig, Regina and Seibel, Andreas and Giese, Holger. On the Unification of Megamodels. MPM 2011. [Link](https://journal.ub.tu-berlin.de/eceasst/article/view/704)

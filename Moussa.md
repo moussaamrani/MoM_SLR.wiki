@@ -2,9 +2,14 @@
 
 **Models**
 
-- What kind of models/formalisms are managed?
-- What type of models in the OMG pyramid (MMM, MM ou M)
-- What kind of application domain?
+- What **kind** of models/formalisms are managed?
+- What **type** of models in the OMG pyramid (MMM, MM ou M)
+- What is the **nature** of the models, i.e. are they _prescriptive_ (defining a _desired_ behaviour/situation), or _descriptive_ (defining current ones)?
+- What kind of **application domain**?
+
+**Relations**
+- What **kinds of relations** exist between elements of the mM?
+- Are relations **composite**, meaning they allow to define subrelations?
 
 **Computations**
 

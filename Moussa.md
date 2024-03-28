@@ -1,5 +1,9 @@
 # GENERAL CONSIDERATIONS
 
+**General Questions**
+
+- What do we consider heterogeneous? Typically, reconciling models from the same _semantic_ space should not be considered as model management; but rather models with different semantic spaces (or, to use MPM parlance, different _formalisms_).
+
 **Models**
 
 - What **kind** of models/formalisms are managed?
@@ -7,7 +11,7 @@
 - What is the **nature** of the models, i.e. are they _prescriptive_ (defining a _desired_ behaviour/situation), or _descriptive_ (defining current ones)?
 - What kind of **application domain**?
 
-</u>**Ñote**</u> 
+
 
 **Relations**
 - What **kinds of relations** exist between elements of the mM?

@@ -20,7 +20,7 @@
 # READINGS
 
 
-## Bilic, D. and Brosse, E. and Sadovykh, A. and Truscan, D. et al. An Integrated Model-based Tool Chain for Managing Variability in Complex System Design (ME 2019)
+## &#x2611; Bilic, D. and Brosse, E. and Sadovykh, A. and Truscan, D. et al. An Integrated Model-based Tool Chain for Managing Variability in Complex System Design (ME 2019)
 
 3-phase approach: 
 1. Problem Domain, which includes the variability model based on FMs;
@@ -35,7 +35,7 @@ Clever toolchain to sync, and coordinate, the various models involved
 
 ***Do we consider all the literature on SPLs/SysPLs as part of MoM?***
 
-## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
+## &#9745; Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
 
 A Global Model Management (GMM) language allows three things: 
 

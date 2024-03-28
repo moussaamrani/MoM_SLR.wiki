@@ -7,6 +7,8 @@
 - What is the **nature** of the models, i.e. are they _prescriptive_ (defining a _desired_ behaviour/situation), or _descriptive_ (defining current ones)?
 - What kind of **application domain**?
 
+~~**Ñote:** 
+
 **Relations**
 - What **kinds of relations** exist between elements of the mM?
 - Are relations **composite**, meaning they allow to define subrelations?
@@ -20,7 +22,7 @@
 # READINGS
 
 
-## &#x2611; Bilic, D. and Brosse, E. and Sadovykh, A. and Truscan, D. et al. An Integrated Model-based Tool Chain for Managing Variability in Complex System Design (ME 2019)
+## Bilic, D. and Brosse, E. and Sadovykh, A. and Truscan, D. et al. An Integrated Model-based Tool Chain for Managing Variability in Complex System Design (ME 2019)
 
 3-phase approach: 
 1. Problem Domain, which includes the variability model based on FMs;
@@ -35,7 +37,7 @@ Clever toolchain to sync, and coordinate, the various models involved
 
 ***Do we consider all the literature on SPLs/SysPLs as part of MoM?***
 
-## &#9745; Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
+## Blouin, Dominique and Eustache, Yvan  and Diguet, Jean-Philippe. Extensible Global Model Management with Metamodel Subsets and Model Synchronization (GeMoC 2014)
 
 A Global Model Management (GMM) language allows three things: 
 
@@ -53,7 +55,15 @@ Very similar to FTG+PM, with three additional features:
 
 This is Workshop paper, maybe a more elaborated description in another paper would provide more details on the kind of relations that may be useful, how it is interesting in practice and which actual work relies on language designers and meta-/modellers. Also a more elaborated description of the example could help better grasp the added value (specifically, the "sync" part is difficult to assess on this example alone).
 
-## Hebig, Regina and Seibel, Andreas and Giese, Holger. On The Unification of Megamodels (MPM 2010) **[!MUST READ!]**
+## &#x2611; Hebig, Regina and Seibel, Andreas and Giese, Holger. On The Unification of Megamodels (MPM 2010) **[!MUST READ!]**
+
+## Boronat, Artur and Knapp, Alexander and Meseguer, Jose and Wirsing, Martin. What Is A Multi-Modeling Language (WADT 2008)
+
+***This paper should be rejected***
+
+A semantic theory (MEL, the usual with Boronat/Meseguer) for capturing transformations between meta-/models, but without a proper combination of languages themselves.
+
+## Braun, German and Fillottrani, Pablo R. and Keet, CM. A Framework For Interoperability Between Models With Hybrid Tools (IIS 2023)
 
 
 

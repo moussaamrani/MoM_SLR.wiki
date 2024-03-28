@@ -7,7 +7,7 @@
 - What is the **nature** of the models, i.e. are they _prescriptive_ (defining a _desired_ behaviour/situation), or _descriptive_ (defining current ones)?
 - What kind of **application domain**?
 
-~~**Ñote:** 
+</u>**Ñote**</u> 
 
 **Relations**
 - What **kinds of relations** exist between elements of the mM?

@@ -69,7 +69,9 @@ A semantic theory (MEL, the usual with Boronat/Meseguer) for capturing transform
 
 ## Braun, German and Fillottrani, Pablo R. and Keet, CM. A Framework For Interoperability Between Models With Hybrid Tools (IIS 2023)
 
+**REJECTED!**
 
+This is a typical example of what **interoperability** among _languages_ belonging to the same _formalism_ (in MPM, we talk about _paradigm_): the paper describes how to reconciles models written in UML CDs/ODs, E/R and ORM2 (each basically describing sets and their elements).
 
 
 

@@ -86,5 +86,5 @@ R. Salay, J. Mylopoulos, S. Easterbrook. Using Macromodels to Manage Collections
  
 # Snowballing
 
-- [ ] Jouault, Frédéric and Vanhooff, Bert and Bruneliere, Hugo et al. Inter-DSL coordination support by combining megamodeling and model weaving. pp. 2011–2018, SAC 2010
+- [ ] &#9745; Jouault, Frédéric and Vanhooff, Bert and Bruneliere, Hugo et al. Inter-DSL coordination support by combining megamodeling and model weaving. pp. 2011–2018, SAC 2010
 - [ ] dezadez
